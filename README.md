@@ -192,6 +192,7 @@ _Third party applications that integrate with Redmine._
 - [Drupal Integration with Redmine](https://drupalintegration.com/app/redmine)
 - [GitLab documentation on external issue tracker Redmine](https://docs.gitlab.com/ee/user/project/integrations/redmine.html)
 - [LambdaTest documention on Redmine integration](https://www.lambdatest.com/support/docs/redmine-integration/)
+- [Redtick](https://github.com/syky27/redtick) - Open source cross-platform time tracker (macOS, Windows, Linux, iOS, Android) that connects to Redmine over the REST API, with offline queueing and automatic per-day splitting of entries that cross midnight.
 - [Test Rail documentation on integrate with Redmine](https://support.gurock.com/hc/en-us/articles/7689725559188-Integrate-with-Redmine)
 
 ## Contributing
