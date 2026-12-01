@@ -95,6 +95,9 @@ _Plugins, which are not working with the latest stable Redmine version or have n
 
 _Plugins, which are provided by companies and not downloadable without a license or without login or without require an email address to download. Plugins without public code repository._
 
+- [at_rechnungstellung](https://redmine-plugins.atori.de/en/rechnungstellung.html) - Invoices from Redmine time entries with ZUGFeRD and XRechnung e-invoice output (German e-invoicing mandate), customers, payments, bulk export.
+- [at_watcher](https://redmine-plugins.atori.de/en/watcher.html) - External watchers: notify e-mail addresses without a Redmine account about issue changes, with unsubscribe link.
+- [at_zeiterfassung](https://redmine-plugins.atori.de/en/zeiterfassung.html) - Weekly timesheet grid with submission and approval workflow, timers and export templates for contractor portals.
 - [redmine_agile](https://www.redmineup.com/pages/plugins/agile) - Editable drag & drop Scrum and Kanban boards and Agile charts.
 - [redmine_automation](https://alphanodes.com/redmine-automation) - Use rules and time schedules to automate routine tasks and optimize existing data volumes.
 - [redmine_checklists](https://www.redmineup.com/pages/plugins/checklists) - Simple, yet powerful checklists for issues.
