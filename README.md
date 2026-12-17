@@ -26,6 +26,7 @@ Redmine is open source and released under the terms of the [GNU General Public L
   - [Books](#books)
   - [Other channels](#other-channels)
   - [Third Party Redmine integrations](#third-party-redmine-integrations)
+  - [Miscellaneous](#miscellaneous)
   - [Contributing](#contributing)
 
 ## Official resources
@@ -193,6 +194,10 @@ _Third party applications that integrate with Redmine._
 - [GitLab documentation on external issue tracker Redmine](https://docs.gitlab.com/ee/user/project/integrations/redmine.html)
 - [LambdaTest documention on Redmine integration](https://www.lambdatest.com/support/docs/redmine-integration/)
 - [Test Rail documentation on integrate with Redmine](https://support.gurock.com/hc/en-us/articles/7689725559188-Integrate-with-Redmine)
+
+## Miscellaneous
+
+- [Ironlined Redmine source checker](https://github.com/Ironlined/aws-readiness-tools/blob/main/guides/lightsail-recovery.md#compare-a-redmine-6-installation-with-upstream-files) - Compare local Redmine 6 migration scripts and models with upstream release files offline.
 
 ## Contributing
 
